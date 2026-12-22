@@ -1,0 +1,3 @@
+numbers=[7,22,58,12,72]
+largest=max(numbers);
+print("Largest Number:", largest)
